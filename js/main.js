@@ -33,3 +33,16 @@ if(lb){const li=lb.querySelector('img');
  document.addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('open')})}
 // contact form: show thank-you after redirect
 if(location.search.includes('sent=1')){const n=document.getElementById('note');if(n)n.hidden=false}
+
+// Tawk.to chat widget (loaded on every page that includes this shared script).
+//Start of Tawk.to Script
+var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+(function(){
+var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+s1.async=true;
+s1.src='https://embed.tawk.to/6b17063be2258aa1a445adf6/1k98v0mqf';
+s1.charset='UTF-8';
+s1.setAttribute('crossorigin','*');
+s0.parentNode.insertBefore(s1,s0);
+})();
+//End of Tawk.to Script
